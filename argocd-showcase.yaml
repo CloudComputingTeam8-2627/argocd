@@ -8,7 +8,7 @@ spec:
     namespace: paas-group8-showcase
   project: default
   source:
-    path: simpleSlideShow/overlays/test/
+    path: base
     repoURL: https://github.com/CloudComputingTeam8-2627/deployment.git
     targetRevision: main
   syncPolicy:
