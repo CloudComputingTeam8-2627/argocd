@@ -2,11 +2,12 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: inholland-sat
+  namespace: paas-group8-argocd
 spec:
   destination:
     server: https://kubernetes.default.svc
     namespace: paas-group8-showcase
-  project: default
+  project: paas-paas-group8
   source:
     path: showcase
     repoURL: https://github.com/CloudComputingTeam8-2627/deployment.git
