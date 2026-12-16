@@ -1,7 +1,7 @@
 apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
-  name: inholland-sat
+  name: inholland-sat-1
   namespace: paas-group8-argocd
 spec:
   destination:
